@@ -2,7 +2,7 @@
   <PropertyGroup>
     <LangVersion>latest</LangVersion>
     <Version>0.10.0</Version>
-    <NoWarn>$(NoWarn);CS1591;CS0162;SIXLABORS0001</NoWarn>
+    <NoWarn>$(NoWarn);CS1591;CS0162</NoWarn>
     <AbpProjectType>module</AbpProjectType>
   </PropertyGroup>
 
