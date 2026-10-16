@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <Import Project="..\..\common.props" />
 
@@ -6,7 +6,7 @@
 		<RootNamespace>IczpNet.AbpCommons</RootNamespace>
 		<TargetFramework>net10.0</TargetFramework>
 		<!--<TargetFrameworks>net10.0</TargetFrameworks>-->
-		<Version>0.10.0</Version>
+		<Version>0.11.0</Version>
 		<RepositoryUrl>https://github.com/Iczp/AbpCommons.git</RepositoryUrl>
 		<PackageProjectUrl>https://github.com/Iczp/AbpCommons.git</PackageProjectUrl>
 		<GenerateDocumentationFile>True</GenerateDocumentationFile>
@@ -31,7 +31,10 @@
 	
 
   <ItemGroup>
+		<PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
+		<PackageReference Include="Serilog.Sinks.Async" Version="2.1.0" />
 		<PackageReference Include="Volo.Abp.AspNetCore.Mvc" Version="10.6.1" />
+		<PackageReference Include="Volo.Abp.Caching" Version="10.6.1" />
   </ItemGroup>
 
   <ItemGroup>

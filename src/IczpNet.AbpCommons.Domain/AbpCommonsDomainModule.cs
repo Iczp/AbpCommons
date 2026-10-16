@@ -26,7 +26,7 @@ public class AbpCommonsDomainModule : AbpModule
 
     //    //app.UseStaticJsonSerializer();
 
-    //    //app.UseStaticAutoMapper();
+    //    //app.UseStaticObjectMapper();
 
     //    await base.OnApplicationInitializationAsync(context);
     //}

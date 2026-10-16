@@ -48,7 +48,10 @@ public static class PagedListExtensions
                 entities = await entityAction?.Invoke(entities);
             }
 
-            items = objectMapper.Map<List<T>, List<TOuputDto>>(entities);
+            // Already projected results do not need an identity map registration.
+            items = typeof(T) == typeof(TOuputDto)
+                ? (List<TOuputDto>)(object)entities
+                : objectMapper.Map<List<T>, List<TOuputDto>>(entities);
         }
 
         return new PagedResultDto<TOuputDto>(totalCount, items);

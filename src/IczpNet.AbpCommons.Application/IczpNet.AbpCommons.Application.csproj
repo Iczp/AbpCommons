@@ -5,7 +5,7 @@
 	<PropertyGroup>
 		<RootNamespace>IczpNet.AbpCommons</RootNamespace>
 		<TargetFramework>net10.0</TargetFramework>
-		<Version>0.10.0</Version>
+		<Version>0.11.0</Version>
 		<RepositoryUrl>https://github.com/Iczp/AbpCommons.git</RepositoryUrl>
 		<PackageProjectUrl>https://github.com/Iczp/AbpCommons.git</PackageProjectUrl>
 		<GenerateDocumentationFile>True</GenerateDocumentationFile>
@@ -29,7 +29,7 @@
 	</ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Volo.Abp.AutoMapper" Version="10.6.1" />
+    <PackageReference Include="Volo.Abp.Mapperly" Version="10.6.1" />
     <PackageReference Include="Volo.Abp.Ddd.Application" Version="10.6.1" />
     <ProjectReference Include="..\IczpNet.AbpCommons.Application.Contracts\IczpNet.AbpCommons.Application.Contracts.csproj" />
     <ProjectReference Include="..\IczpNet.AbpCommons.Domain\IczpNet.AbpCommons.Domain.csproj" />

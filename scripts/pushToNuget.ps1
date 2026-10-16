@@ -34,7 +34,7 @@ Write-Host "工作根目录  : $solutionRoot" -ForegroundColor Gray
 Write-Host "解决方案    : $($solutionFile.Name)" -ForegroundColor Yellow
 
 # 2. 探测当前版本号
-$defaultVersion = "0.10.0"
+$defaultVersion = "0.11.0"
 $commonPropsPath = Join-Path $solutionRoot "common.props"
 if (Test-Path $commonPropsPath) {
     $propsContent = Get-Content $commonPropsPath -Raw -Encoding utf8
