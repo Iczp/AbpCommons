@@ -51,6 +51,14 @@ public static class EventBusTransportExtensions
         {
             options.Services.TryAddSingleton<IConnectionMultiplexer>(_ => ConnectionMultiplexer.Connect(redis));
         }
+        options.Services.PostConfigure<Volo.Abp.RabbitMQ.AbpRabbitMqOptions>(rabbit =>
+        {
+            var concurrency = configuration.GetValue<ushort?>("EventBus:RabbitMQ:ConsumerDispatchConcurrency") ?? 16;
+            if (rabbit.Connections.Default != null)
+            {
+                rabbit.Connections.Default.ConsumerDispatchConcurrency = concurrency;
+            }
+        });
         options.Services.PostConfigure<AbpRabbitMqEventBusOptions>(eventBus =>
         {
             eventBus.ConnectionName = "Default";
