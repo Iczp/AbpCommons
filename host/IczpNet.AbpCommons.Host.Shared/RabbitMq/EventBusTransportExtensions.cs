@@ -57,7 +57,7 @@ public static class EventBusTransportExtensions
             eventBus.ClientName = queueName;
             eventBus.ExchangeName = "rctea.events";
             eventBus.ExchangeType = "topic";
-            eventBus.PrefetchCount ??= 32;
+            eventBus.PrefetchCount ??= configuration.GetValue<ushort?>("EventBus:RabbitMQ:PrefetchCount") ?? 128;
         });
     }
 }
